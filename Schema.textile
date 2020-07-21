@@ -1,0 +1,35 @@
+Users
+
+| Column Name | Data Type | Details |
+| id  | integer  | not null, primary key |
+| username  | string | not null, unique, indexed |
+| email | string | not null, unique, indexed |
+| password_digest | string | not null |
+| session_ token | string | not null |
+| create_at | datetime | not null |
+| update_at | datetime | not null |
+
+Movies
+
+| Column Name | Data Type | Details |
+| id  | integer  | not null, primary key |
+| title | string | not null |
+| genre | string | not null |
+| description | text | not null |
+| movie_length | integer | not null |
+| year | integer | not null |
+| content_rating | string | not null |
+| year | integer | not null |
+| content_rating | string | not null |
+| cast | string | not null |
+| create_at | datetime | not null |
+| update_at | datetime | not null |
+
+My List
+
+| Column Name | Data Type | Details |
+| id | integer | not null, primary key |
+| user_id | integer | not null, indexed, unique |
+| movie_id | integer | not null, indexed, unique |
+| create_at | datetime | not null |
+| update_at | datetime | not null |
