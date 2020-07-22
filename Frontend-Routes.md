@@ -15,17 +15,20 @@
     * New User Form
 
 * /browser
-    * Movie Index
-    * Movie Genres
+    * Movies Index
+    * Movies Genres
 
 * /watch/:id
     * Movie (Playback)
 
 * /mylist/:id
-    * Movie Index (saved by user)
+    * Movies Index (saved by user)
+
+* /genre 
+    * Movies Index (based on genre)
 
 * /search?q=(query string)
-    * Movie Index (based on query string)
+    * Movies Index (based on query string)
 
 
 
