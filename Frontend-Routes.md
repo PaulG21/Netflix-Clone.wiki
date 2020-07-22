@@ -1,7 +1,7 @@
 * /Root
     * App
       * NavBar
-          * Netflix logo (home), Browse (dropdown), Search, User Icon
+          * Netflix logo (home), Home, Movies, Latest, My List, Search User Icon
       * (main component here)
       * Footer
 
@@ -20,6 +20,9 @@
 
 * /watch/:id
     * Movie (Playback)
+
+* /mylist/:id
+    * Movie Index (saved by user)
 
 * /search?q=(query string)
     * Movie Index (based on query string)
