@@ -11,11 +11,14 @@
 * POST /api/session - Log in 
 * DELETE /api/session - Log out 
 
-
 ## Movies
 
 * GET /api/browser - User's homepage with Movie Index
 * GET /api/watch/:id - Movie playback
+
+## Genre
+
+* GET /api/genre - Movies based on genre selected
 
 ## My List
 
