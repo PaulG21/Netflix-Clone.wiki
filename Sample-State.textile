@@ -1,4 +1,6 @@
-{ entities: {
+```Javascript
+
+entities: {
     users: { 
         1: { 
             id: 1,
@@ -17,7 +19,7 @@
         },
     },
 
-   { movies: { 
+   movies: { 
         1: { 
             id: 1,
             title: "Ip Man",
@@ -55,8 +57,6 @@
         Sign In: [Invalid email/password],
         email: [Email already in use],
         password: [Must have minimum of 6 characters]
-  },  
-    }
-}
-}
-}
+     } 
+
+```
