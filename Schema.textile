@@ -19,8 +19,6 @@ Movies
 | movie_length | integer | not null |
 | year | integer | not null |
 | content_rating | string | not null |
-| year | integer | not null |
-| content_rating | string | not null |
 | cast | string | not null |
 | create_at | datetime | not null |
 | update_at | datetime | not null |
