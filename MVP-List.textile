@@ -1,6 +1,6 @@
 Welcome to the MovieFlix wiki!
 
-MovieFlix (working title), a Netflix clone, is a streaming app which gives you access to the latest and greatest movies from the comfort of your home with a simple click of a button.
+Nextflix, a Netflix clone, is a streaming app which gives you access to the latest and greatest movies from the comfort of your home with a simple click of a button.
 
 
 1. Hosting on Heroku (07/27/20)
